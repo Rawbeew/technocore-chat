@@ -29,7 +29,7 @@ dependencies = [
 dev = [
     "coverage>=7.15.4",
     "pytest>=9.1.1",
-    "httpx2>=2.10.0",
+    "httpx2>=2.12.0",
     "ruff>=0.16.1",
     "ty>=0.0.71",
     # The task runner behind the repo-root justfile, from PyPI rather than a system package
